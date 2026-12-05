@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vesper Releases & SHA-256 Checksums
+    url: https://github.com/monte-alt/vesper/releases
+    about: Download the latest portable VesperLauncher.exe + vesper.exe release bundle.
+  - name: Join Vesper on Fluxer
+    url: https://fluxer.gg/vn3HEm5r
+    about: Project updates, setup help, and AMD Radeon benchmark discussion.
