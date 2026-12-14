@@ -47,7 +47,7 @@ body:
     id: build
     attributes:
       label: Vesper Release / Commit Tag
-      placeholder: "v0.9.3"
+      placeholder: "v1.0.0"
     validations:
       required: true
   - type: textarea
