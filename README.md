@@ -62,6 +62,7 @@ DirectX 12 Agility SDK `1.621.0` and AMD FidelityFX (FSR 4 / FSR 3.1) are bundle
 
 - **Build Cache gets the whole pipeline list** (about 83,500, not 60,000). If your cache holds about 60,000, update and press **Rebuild Cache** once.
 - Fixed the cache screen getting stuck, the wrong game exe being auto-detected, and a few refused pipelines keeping **Play** locked.
+- From the next version on, a popup tells you when there is an update, and the launcher can install updates by itself if you choose.
 - [Full release notes](https://github.com/monte-alt/vesper/releases/tag/v1.0.1)
 
 ---
