@@ -1,21 +1,21 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-dark.svg?v=10">
-  <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-light.svg?v=10">
-  <img src="docs/media/hero-dark.svg?v=10" alt="Vesper v1.0.0 - AMD Radeon DirectX 12 Compatibility Runtime for Windows x64">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-dark.svg?v=11">
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-light.svg?v=11">
+  <img src="docs/media/hero-dark.svg?v=11" alt="Vesper v1.0.1 - AMD Radeon DirectX 12 Compatibility Runtime for Windows x64">
 </picture>
 
 <div align="center">
 
 **[Join the Vesper community on Fluxer](https://fluxer.gg/vn3HEm5r)** for project updates, setup help, and AMD Radeon benchmark reports.
 
-[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-DC3E42?style=flat-square&labelColor=101216)](https://github.com/monte-alt/vesper/releases/latest)
+[![Release: v1.0.1](https://img.shields.io/badge/Release-v1.0.1-DC3E42?style=flat-square&labelColor=101216)](https://github.com/monte-alt/vesper/releases/latest)
 [![GPU: AMD Radeon RDNA 2+](https://img.shields.io/badge/GPU-AMD%20Radeon%20(RDNA%202%2B)-DC3E42?style=flat-square&labelColor=101216)](#requirements)
 [![7-Scene Avg: 43.8 FPS](https://img.shields.io/badge/7--Scene%20Avg-43.8%20FPS%20(1%25%20Low%2029.1)-2EC27E?style=flat-square&labelColor=101216)](#benchmarks)
 [![Distribution: Freeware Win64](https://img.shields.io/badge/Distribution-Freeware%20Win64-2EC27E?style=flat-square&labelColor=101216)](LICENSE)
 
 **Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series ("Scarlett") titles, built for AMD Radeon GPUs.**
 
-[Download v1.0.0](https://github.com/monte-alt/vesper/releases/latest) · [Requirements](#requirements) · [What's New](#whats-new-since-v093) · [Benchmarks](#benchmarks) · [Known Issues](#known-issues) · [Report a Bug](#reporting-bugs--getting-help) · [Credits](#credits)
+[Download v1.0.1](https://github.com/monte-alt/vesper/releases/latest) · [Requirements](#requirements) · [What's New](#whats-new-since-v093) · [Benchmarks](#benchmarks) · [Known Issues](#known-issues) · [Report a Bug](#reporting-bugs--getting-help) · [Credits](#credits)
 
 </div>
 
@@ -46,15 +46,23 @@ DirectX 12 Agility SDK `1.621.0` and AMD FidelityFX (FSR 4 / FSR 3.1) are bundle
 
 ## Getting Started
 
-1. Download **`Vesper-v1.0.0-win64.zip`** from [Releases](https://github.com/monte-alt/vesper/releases/latest) and check it against **`SHA256SUMS.txt`**:
+1. Download **`Vesper-v1.0.1-win64.zip`** from [Releases](https://github.com/monte-alt/vesper/releases/latest) and check it against **`SHA256SUMS.txt`**:
    ```powershell
-   Get-FileHash .\Vesper-v1.0.0-win64.zip -Algorithm SHA256
+   Get-FileHash .\Vesper-v1.0.1-win64.zip -Algorithm SHA256
    ```
 2. Extract it to a local folder (for example `D:\Vesper\`).
 3. Run **`VesperLauncher.exe`**, point **Paths** at your own game folder, and clear anything red in **System Prechecks**. The launcher also checks your AMD driver version and Windows GPU timeout setting.
-4. Run **Build Cache** once (it shows progress and time left), pick a graphics profile, and press **Play**.
+4. Run **Build Cache** once. The game opens so you can finish its setup screens, closes by itself, and the launcher compiles the rest (around 20 minutes, depending on your CPU). Then pick a graphics profile and press **Play**.
 
 **Keys:** `~` in-game menu · `F3` performance HUD · `F12` screenshot · full keyboard, mouse and controller bindings are in `CONTROLS.md`.
+
+---
+
+## New in v1.0.1
+
+- **Build Cache gets the whole pipeline list** (about 83,500, not 60,000). If your cache holds about 60,000, update and press **Rebuild Cache** once.
+- Fixed the cache screen getting stuck, the wrong game exe being auto-detected, and a few refused pipelines keeping **Play** locked.
+- [Full release notes](https://github.com/monte-alt/vesper/releases/tag/v1.0.1)
 
 ---
 
@@ -186,10 +194,8 @@ Launcher **7-Scene Benchmark**, **Console** profile, run by a community tester o
 - Series S mode only offers the Low and Console profiles.
 
 **Launcher**
-- Auto-detect can pick the wrong game exe. Browse to it yourself if that happens.
 - The first Build Cache takes a long time, and some settings changes need a rebuild before Play unlocks.
 - Mods are third-party and not vetted by Vesper. If you crash, try again with mods off.
-- Upgrading with your own FidelityFX folder set in **Paths**? Point **FidelityFX Folder** at the `vesper\fsr` folder so the bundled FSR files (with frame generation) are used.
 
 **Hardware**
 - Only AMD Radeon GPUs are supported. The launcher blocks NVIDIA and Intel.
