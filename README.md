@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-dark.svg?v=12">
-  <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-light.svg?v=12">
-  <img src="docs/media/hero-dark.svg?v=12" alt="Vesper v1.2.0 - AMD Radeon DirectX 12 Compatibility Runtime for Windows x64">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-1.2.0-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-1.2.0-light.svg">
+  <img src="docs/media/hero-1.2.0-dark.svg" alt="Vesper v1.2.0 - AMD Radeon DirectX 12 Compatibility Runtime for Windows x64">
 </picture>
 
 <div align="center">
@@ -111,9 +111,9 @@ DirectX 12 Agility SDK `1.621.0`, AMD FidelityFX `4.1.2` (FSR 4 / FSR 4 Lite / F
 ## Benchmarks
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/media/perf-progression-dark.svg?v=9">
-  <source media="(prefers-color-scheme: light)" srcset="docs/media/perf-progression-light.svg?v=9">
-  <img src="docs/media/perf-progression-dark.svg?v=9" alt="Vesper 5-scene benchmark, v1.2.0 compared with v1.1.0">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/perf-progression-1.2.0-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/perf-progression-1.2.0-light.svg">
+  <img src="docs/media/perf-progression-1.2.0-dark.svg" alt="Vesper 5-scene benchmark, v1.2.0 compared with v1.1.0">
 </picture>
 
 Five fixed drives at 1440p native with hardware ray tracing, on **Ryzen 7 5800X3D · Radeon RX 9070 XT 16 GB · 32 GB DDR4 · Windows 11**. Same PC and settings for both versions, measured on different days: v1.1.0 in its release run, v1.2.0 as the average of two runs.
