@@ -1,67 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 518" width="1100" height="518" role="img" aria-label="Vesper v1.0.0 7-scene benchmark: 43.8 FPS average, 29.1 FPS 1% low; per-scene average FPS compared with v0.9.3">
-<rect x="0.75" y="0.75" width="1098.5" height="516.5" rx="18" fill="#08090B" stroke="#222630" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 452" width="1100" height="452" role="img" aria-label="Vesper v1.2.0 5-scene benchmark: 45.0 FPS average, 24.6 FPS 1% low, compared with v1.1.0 at 42.4 and 23.6">
+<rect x="0.75" y="0.75" width="1098.5" height="450.5" rx="18" fill="#08090B" stroke="#222630" stroke-width="1.5"/>
 <g transform="translate(28, 22) scale(0.5)"><rect width="64" height="64" rx="14" fill="#101216" stroke="#2B303C" stroke-width="2"/><path d="M10 15L32 54L54 15H43.5L32 35.4L20.5 15H10Z" fill="#DC3E42"/><path d="M24.5 15L32 28.3L39.5 15H24.5Z" fill="#F2F3F5"/></g>
-<text x="70" y="40" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F2F3F5">7-Scene Benchmark · v1.0.0</text>
-<text x="70" y="59" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="500" fill="#9CA1AC">Launcher benchmark, Console profile · community tester · Ryzen 7 7800X3D · Radeon RX 9070 · 32 GB DDR5</text>
-<line x1="28" y1="76" x2="1072" y2="76" stroke="#1D2129"/>
-<rect x="28" y="90" width="150" height="52" rx="10" fill="#101216" stroke="#222630"/><text x="44" y="110" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#9CA1AC">Overall Avg</text><text x="44" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="700" fill="#F2F3F5">43.8 FPS</text>
-<rect x="190" y="90" width="150" height="52" rx="10" fill="#101216" stroke="#222630"/><text x="206" y="110" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#9CA1AC">1% Low</text><text x="206" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="700" fill="#2EC27E">29.1 FPS</text>
-<rect x="904" y="108" width="12" height="12" rx="3" fill="#6B7FD7"/><text x="922" y="118.5" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" fill="#9CA1AC">v0.9.3</text>
-<rect x="986" y="108" width="12" height="12" rx="3" fill="#DC3E42"/><text x="1004" y="118.5" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#F2F3F5">v1.0.0</text>
-<line x1="300.0" y1="156" x2="300.0" y2="474" stroke="#1D2129"/>
-<text x="300.0" y="490" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">0</text>
-<line x1="445.0" y1="156" x2="445.0" y2="474" stroke="#1D2129"/>
-<text x="445.0" y="490" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">15</text>
-<line x1="590.0" y1="156" x2="590.0" y2="474" stroke="#1D2129" stroke-dasharray="3 3"/>
-<text x="590.0" y="490" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">30</text>
-<line x1="735.0" y1="156" x2="735.0" y2="474" stroke="#1D2129"/>
-<text x="735.0" y="490" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">45</text>
-<line x1="880.0" y1="156" x2="880.0" y2="474" stroke="#1D2129"/>
-<text x="880.0" y="490" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">60 FPS</text>
-<text x="28" y="175" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">1.</tspan> Open Streaming Pass</text>
-<path d="M300,165 H566.3133333333333 Q569.3133333333333,165 569.3133333333333,168 V170 Q569.3133333333333,173 566.3133333333333,173 H300 Z" fill="#6B7FD7"/>
-<text x="577.3133333333333" y="173" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">27.9</text>
-<rect x="300" y="176" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,176 H727.1666666666667 Q730.1666666666667,176 730.1666666666667,179 V181 Q730.1666666666667,184 727.1666666666667,184 H300 Z" fill="#DC3E42"/>
-<text x="738.1666666666667" y="184" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">44.5</text>
-<text x="1072" y="180" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">37.3</tspan></text>
-<text x="28" y="221" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">2.</tspan> Urban Sunset (RT)</text>
-<path d="M300,211 H504.93 Q507.93,211 507.93,214 V216 Q507.93,219 504.93,219 H300 Z" fill="#6B7FD7"/>
-<text x="515.9300000000001" y="219" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">21.5</text>
-<rect x="300" y="222" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,222 H685.6 Q688.6,222 688.6,225 V227 Q688.6,230 685.6,230 H300 Z" fill="#DC3E42"/>
-<text x="696.6" y="230" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">40.2</text>
-<text x="1072" y="226" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">21.6</tspan></text>
-<text x="28" y="267" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">3.</tspan> Dense City Driving (Midday)</text>
-<path d="M300,257 H472.6433333333333 Q475.6433333333333,257 475.6433333333333,260 V262 Q475.6433333333333,265 472.6433333333333,265 H300 Z" fill="#6B7FD7"/>
-<text x="483.6433333333333" y="265" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">18.2</text>
-<rect x="300" y="268" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,268 H686.5666666666666 Q689.5666666666666,268 689.5666666666666,271 V273 Q689.5666666666666,276 686.5666666666666,276 H300 Z" fill="#DC3E42"/>
-<text x="697.5666666666666" y="276" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">40.3</text>
-<text x="1072" y="272" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">27.0</tspan></text>
-<text x="28" y="313" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">4.</tspan> Dense City Street Walk</text>
-<text x="44" y="329" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#656B78">new scene</text>
-<rect x="300" y="308.5" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,308.5 H704.9333333333334 Q707.9333333333334,308.5 707.9333333333334,311.5 V313.5 Q707.9333333333334,316.5 704.9333333333334,316.5 H300 Z" fill="#DC3E42"/>
-<text x="715.9333333333334" y="316.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">42.2</text>
-<text x="1072" y="318" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">30.2</tspan></text>
-<text x="28" y="359" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">5.</tspan> Night Reflections (Twilight)</text>
-<path d="M300,349 H488.49666666666667 Q491.49666666666667,349 491.49666666666667,352 V354 Q491.49666666666667,357 488.49666666666667,357 H300 Z" fill="#6B7FD7"/>
-<text x="499.49666666666667" y="357" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">19.8</text>
-<rect x="300" y="360" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,360 H674.9666666666667 Q677.9666666666667,360 677.9666666666667,363 V365 Q677.9666666666667,368 674.9666666666667,368 H300 Z" fill="#DC3E42"/>
-<text x="685.9666666666667" y="368" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">39.1</text>
-<text x="1072" y="364" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">32.0</tspan></text>
-<text x="28" y="405" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">6.</tspan> Low-Altitude Jet Flyover</text>
-<text x="44" y="421" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#656B78">new scene</text>
-<rect x="300" y="400.5" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,400.5 H772.6 Q775.6,400.5 775.6,403.5 V405.5 Q775.6,408.5 772.6,408.5 H300 Z" fill="#DC3E42"/>
-<text x="783.6" y="408.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">49.2</text>
-<text x="1072" y="410" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">36.4</tspan></text>
-<text x="28" y="451" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">7.</tspan> Open-Water Speedboat Run</text>
-<text x="44" y="467" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#656B78">new scene</text>
-<rect x="300" y="446.5" width="580" height="8" rx="3" fill="#16191F"/>
-<path d="M300,446.5 H790.9666666666667 Q793.9666666666667,446.5 793.9666666666667,449.5 V451.5 Q793.9666666666667,454.5 790.9666666666667,454.5 H300 Z" fill="#DC3E42"/>
-<text x="801.9666666666667" y="454.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">51.1</text>
-<text x="1072" y="456" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low <tspan fill="#2EC27E" font-weight="600">45.0</tspan></text>
+<text x="70" y="40" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F2F3F5">5-Scene Benchmark · v1.2.0</text><text x="70" y="59" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="500" fill="#9CA1AC">1440p native, hardware ray tracing, no upscaling, no frame generation · Ryzen 7 5800X3D · Radeon RX 9070 XT · 32 GB DDR4</text><line x1="28" y1="76" x2="1072" y2="76" stroke="#1D2129"/>
+<rect x="28" y="90" width="198" height="52" rx="10" fill="#101216" stroke="#222630"/><text x="44" y="110" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#9CA1AC">Overall average</text><text x="44" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="700" fill="#F2F3F5">45.0 FPS</text><text x="210" y="132" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">was 42.4</text>
+<rect x="238" y="90" width="198" height="52" rx="10" fill="#101216" stroke="#222630"/><text x="254" y="110" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="11" fill="#9CA1AC">1% low</text><text x="254" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="700" fill="#2EC27E">24.6 FPS</text><text x="420" y="132" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">was 23.6</text>
+<rect x="904" y="108" width="12" height="12" rx="3" fill="#6B7FD7"/><text x="922" y="118.5" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="500" fill="#9CA1AC">v1.1.0</text>
+<rect x="986" y="108" width="12" height="12" rx="3" fill="#DC3E42"/><text x="1004" y="118.5" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#F2F3F5">v1.2.0</text>
+<line x1="300.0" y1="156" x2="300.0" y2="408" stroke="#1D2129"/><text x="300.0" y="426" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">0</text>
+<line x1="445.0" y1="156" x2="445.0" y2="408" stroke="#1D2129"/><text x="445.0" y="426" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">15</text>
+<line x1="590.0" y1="156" x2="590.0" y2="408" stroke="#1D2129"/><text x="590.0" y="426" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">30</text>
+<line x1="735.0" y1="156" x2="735.0" y2="408" stroke="#1D2129"/><text x="735.0" y="426" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">45</text>
+<line x1="880.0" y1="156" x2="880.0" y2="408" stroke="#1D2129"/><text x="880.0" y="426" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#9CA1AC">60 FPS</text>
+<text x="28" y="180" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">1.</tspan> Coastal highway</text>
+<rect x="300" y="166" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,166 H751.3 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#6B7FD7"/><text x="762.3" y="174.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="400" fill="#9CA1AC">47.0</text>
+<rect x="300" y="179" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,179 H781.3 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#DC3E42"/><text x="792.3" y="187.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">50.1</text>
+<text x="1072" y="180" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low 34.0 → <tspan fill="#2EC27E" font-weight="600">36.3</tspan></text>
+<text x="28" y="230" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">2.</tspan> City at sunset</text>
+<rect x="300" y="216" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,216 H665.3 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#6B7FD7"/><text x="676.3" y="224.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="400" fill="#9CA1AC">38.1</text>
+<rect x="300" y="229" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,229 H682.7 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#DC3E42"/><text x="693.7" y="237.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">39.9</text>
+<text x="1072" y="230" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low 22.1 → <tspan fill="#F2F3F5" font-weight="600">22.2</tspan></text>
+<text x="28" y="280" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">3.</tspan> Dense city, midday</text>
+<rect x="300" y="266" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,266 H650.8 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#6B7FD7"/><text x="661.8" y="274.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="400" fill="#9CA1AC">36.6</text>
+<rect x="300" y="279" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,279 H665.3 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#DC3E42"/><text x="676.3" y="287.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">38.1</text>
+<text x="1072" y="280" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low 21.0 → <tspan fill="#2EC27E" font-weight="600">24.0</tspan></text>
+<text x="28" y="330" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">4.</tspan> Beach boulevard at night</text>
+<rect x="300" y="316" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,316 H663.4 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#6B7FD7"/><text x="674.4" y="324.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="400" fill="#9CA1AC">37.9</text>
+<rect x="300" y="329" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,329 H670.1 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#DC3E42"/><text x="681.1" y="337.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">38.6</text>
+<text x="1072" y="330" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low 24.7 → <tspan fill="#F2F3F5" font-weight="600">23.5</tspan></text>
+<text x="28" y="380" font-family="Sora, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F2F3F5"><tspan fill="#656B78" font-family="JetBrains Mono, Consolas, monospace">5.</tspan> Open-water speedboat</text>
+<rect x="300" y="366" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,366 H802.6 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#6B7FD7"/><text x="813.6" y="374.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="400" fill="#9CA1AC">52.3</text>
+<rect x="300" y="379" width="580" height="9" rx="3" fill="#16191F"/><path d="M300,379 H863.5 q3,0 3,3 v3 q0,3 -3,3 H300 Z" fill="#DC3E42"/><text x="874.5" y="387.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#F2F3F5">58.6</text>
+<text x="1072" y="380" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#9CA1AC">1% low 39.9 → <tspan fill="#2EC27E" font-weight="600">41.8</tspan></text>
 </svg>
