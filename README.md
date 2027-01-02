@@ -8,14 +8,14 @@
 
 **[Join the Vesper community on Fluxer](https://fluxer.gg/vn3HEm5r)** for project updates, setup help, and AMD Radeon benchmark reports.
 
-[![Release: v1.2.0](https://img.shields.io/badge/Release-v1.2.0-DC3E42?style=flat-square&labelColor=101216)](https://github.com/monte-alt/vesper/releases/latest)
+[![Release: v1.2.2](https://img.shields.io/badge/Release-v1.2.2-DC3E42?style=flat-square&labelColor=101216)](https://github.com/monte-alt/vesper/releases/latest)
 [![GPU: AMD Radeon RDNA 2+](https://img.shields.io/badge/GPU-AMD%20Radeon%20(RDNA%202%2B)-DC3E42?style=flat-square&labelColor=101216)](#requirements)
 [![Native Shaders: 317](https://img.shields.io/badge/Native%20Shaders-317%20SM%206.6-2EC27E?style=flat-square&labelColor=101216)](#whats-new-in-v120)
 [![Distribution: Freeware Win64](https://img.shields.io/badge/Distribution-Freeware%20Win64-2EC27E?style=flat-square&labelColor=101216)](LICENSE)
 
 **Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series ("Scarlett") titles, built for AMD Radeon GPUs.**
 
-[Download v1.2.0](https://github.com/monte-alt/vesper/releases/latest) · [Requirements](#requirements) · [What's New in v1.2.0](#whats-new-in-v120) · [Benchmarks](#benchmarks) · [Known Issues](#known-issues) · [Report a Bug](#reporting-bugs--getting-help) · [Credits](#credits)
+[Download v1.2.2](https://github.com/monte-alt/vesper/releases/latest) · [2.0 Beta](BETA.md) · [Requirements](#requirements) · [What's New in v1.2.0](#whats-new-in-v120) · [Benchmarks](#benchmarks) · [Known Issues](#known-issues) · [Report a Bug](#reporting-bugs--getting-help) · [Credits](#credits)
 
 </div>
 
@@ -24,8 +24,11 @@
 > [!IMPORTANT]
 > **Bring Your Own Lawful Dump.** Vesper ships zero game files, proprietary executables, decrypted assets, keys, or downloads. Everything runs locally against user-supplied files. Vesper is distributed as pre-built Windows x64 binaries through [GitHub Releases](https://github.com/monte-alt/vesper/releases/latest).
 
+> [!TIP]
+> **The Vesper 2.0 beta is open to everybody.** It has a new, faster renderer, support for NVIDIA RTX cards, a key for every action and bug reports from inside the game. Update to v1.2.2, then **Settings → App & Updates → Beta** in the launcher. You need a free Fluxer account and 10 GB of space, and you can go back at any time. **[See everything new in the beta](BETA.md)**
+
 > [!NOTE]
-> **Updating from v1.0.x or v1.1.0?** Press **Update** in the launcher, or extract `Vesper-v1.2.0-win64.zip` over your Vesper folder and replace files. Your saves, settings, and installed mods stay intact. Press **Build Cache** once before you play: everything compiles again, and the first build takes a while.
+> **Updating from v1.0.x or v1.1.0?** Press **Update** in the launcher, or extract `Vesper-v1.2.2-win64.zip` over your Vesper folder and replace files. Your saves, settings, and installed mods stay intact. Press **Build Cache** once before you play: everything compiles again, and the first build takes a while.
 
 ---
 
@@ -40,15 +43,15 @@
 | **Storage** | NVMe SSD | |
 | **Other** | Resizable BAR / SAM on | |
 
-DirectX 12 Agility SDK `1.621.0`, AMD FidelityFX `4.1.2` (FSR 4 / FSR 4 Lite / FSR 3.1), and Intel XeSS `3.0.2` (Super Resolution, Multi-Frame Generation, XeLL) are all bundled in the zip. NVIDIA and Intel GPUs are not supported yet.
+DirectX 12 Agility SDK `1.621.0`, AMD FidelityFX `4.1.2` (FSR 4 / FSR 4 Lite / FSR 3.1), and Intel XeSS `3.0.2` (Super Resolution, Multi-Frame Generation, XeLL) are all bundled in the zip. NVIDIA RTX cards work in the open 2.0 beta only. Intel GPUs are not supported.
 
 ---
 
 ## Getting Started
 
-1. Download **`Vesper-v1.2.0-win64.zip`** from [Releases](https://github.com/monte-alt/vesper/releases/latest) and check it against **`SHA256SUMS.txt`**:
+1. Download **`Vesper-v1.2.2-win64.zip`** from [Releases](https://github.com/monte-alt/vesper/releases/latest) and check it against **`SHA256SUMS.txt`**:
    ```powershell
-   Get-FileHash .\Vesper-v1.2.0-win64.zip -Algorithm SHA256
+   Get-FileHash .\Vesper-v1.2.2-win64.zip -Algorithm SHA256
    ```
 2. Extract it to a local folder (for example `D:\Vesper\`).
 3. Run **`VesperLauncher.exe`**, point **Paths** at your own game folder, and clear anything red in **System Prechecks**. The launcher checks your AMD driver version, ReBAR/SAM, SDKs, and Windows GPU timeout setting.
